@@ -22,10 +22,10 @@ Open a new chat and say **"build my webinar"**, with a paragraph about your offe
 - and the assets that make it convincing, as images: a photo of you, screenshots of real results (blur dates or names first), client messages or testimonials (with their OK), your method as a diagram, your booking page, your logo. Each one goes into the deck where it does its job.
 
 ## What you get back
-- the plan: the promise, the one idea, the steps, the doubts to name early, the proof
-- `deck.pptx`: about 45 to 70 slides, with what to say in the speaker notes; it opens in PowerPoint, Keynote or Google Slides
-- the run of show, with the call asked for at about 45 minutes
-- a list of what to gather before you go live
+- the plan: the promise, the one idea, the steps, the doubts to name early, the proof, and three title options
+- `deck.pptx`: about 45 to 70 slides; it opens in PowerPoint, Keynote or Google Slides. Under every slide: where you should be on the clock, what to say, and how to deliver it. Slide 2 is a disclaimer to edit, and each booking slide has a box for your QR code
+- a presenter guide after the last slide: the run of show, the moments that matter, what to do when the room goes quiet, how to turn every question into a reason to book, which slide answers each doubt, and the numbers to check after
+- a list of what to gather before you go live, with any answer that could be read two ways flagged for you to settle
 - a dashboard of all of it, and `my-business.md` to keep for next time
 
 ## Not using Claude?

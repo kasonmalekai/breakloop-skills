@@ -26,7 +26,7 @@ THE TRANSITION AND CLOSE
 A fast recap, one honest question (would you like help going further?), then: the call, who's on it, what happens, what they leave with; that it's free and how long; ask. What comes with booking, one at a time, "so you can...", the gift last. Take the risk out of the call. Money and time doubts first, two answers each, asking again after each. Show the booking page.
 
 EVERY SLIDE
-One idea, readable in 3 seconds, with speaker notes: what to say, what the slide is for, what to ask the chat. Real results only, with their qualifier beside them. "Live" or "limited" only if true. Where a screenshot or testimonial should go, write [ASSET NEEDED: what]. Anything I didn't tell you, write [CONFIRM: what]. No em dashes, and no words like delve, game-changer, unlock, elevate, seamless, crucial, leverage.
+One idea, readable in 3 seconds, with speaker notes: what to say, what the slide is for, what to ask the chat. Real results only, with their qualifier beside them. Wherever a result is on screen, the whole proof line I gave sits on that slide word for word, its credit and qualifier included. If it's long, show the biggest figure large and the whole line under it. Never shorten it, and never squeeze it into "X to Y in N days". "Live" or "limited" only if true. Where a screenshot or testimonial should go, write [ASSET NEEDED: what]. Anything I didn't tell you, write [CONFIRM: what]. No em dashes, and no words like delve, game-changer, unlock, elevate, seamless, crucial, leverage.
 
 Before you answer, count the slides, add up the minutes, and check the call is asked for at 45 to 50.
 ```
