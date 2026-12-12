@@ -1,6 +1,6 @@
 # The webinar builder: setup (about 2 minutes)
 
-Your whole webinar as a PowerPoint deck, slide by slide, with what to say on each one, built to end on a booked call.
+Your book-a-call webinar as a PowerPoint deck, slide by slide, in your own words, with what to say on each one.
 
 ## 1. Turn on file creation
 In Claude, open **Settings → Capabilities** and make sure **Create and edit files** is on. Skills need it.
@@ -9,23 +9,24 @@ In Claude, open **Settings → Capabilities** and make sure **Create and edit fi
 Go to **claude.ai/plugins**, click **Add**, then **Upload plugin**, pick `webinar-builder.zip` and click **Upload**. Don't unzip it first.
 
 ## 3. Use it
-Open a new chat and say **"build my webinar"**, with a paragraph about your offer. It will ask what else it needs in one message, so have these handy (skip any you don't know):
-- what happens on your sales call, and what people leave with even if they don't buy;
-- the one thing the webinar should teach them to do;
-- your method, the steps you take clients through;
-- your story, as far as you're happy to tell it on camera;
-- real client results, worded the way you share them, and any testimonials you can show;
-- the doubts buyers raise before they buy, and who it isn't for;
-- something you could give everyone who stays to the end;
-- live or recorded, and whether anything is really limited;
-- your name, brand colour (a hex code) and booking link;
-- and the assets that make it convincing, as images: a photo of you, screenshots of real results (blur dates or names first), client messages or testimonials (with their OK), your method as a diagram, your booking page, your logo. Each one goes into the deck where it does its job.
+Open a new chat and say **"build my webinar"**. Then hand it your material, because that's where your stories, your buyers' doubts and the way you talk live. One or two of these is plenty:
+- a past class, webinar or workshop (its transcript: Zoom, Fathom and most recorders export one);
+- a sales call (its transcript);
+- 3 to 5 of your posts or video scripts, or your sales page.
+
+It reads them first and only asks what they don't answer, in one message. Have these handy in case: what happens on your call, your steps, a real result or two, live or recorded and who'll watch, something you can give everyone who stays to the end, whether anything is really limited, and your name, brand colour and booking link. It never asks your price or your revenue.
+
+Before it writes a single slide, it reads back what it has and shows you the plan. Say yes, or fix a line.
+
+Photos, screenshots of results (blur names and dates first) and your booking page make it stronger. Send them if you have them; each one goes on the slide where it does its job.
 
 ## What you get back
-- the plan: the promise, the one idea, the steps, the doubts to name early, the proof, and three title options
-- `deck.pptx`: about 45 to 70 slides; it opens in PowerPoint, Keynote or Google Slides. Under every slide: where you should be on the clock, what to say, and how to deliver it. Slide 2 is a disclaimer to edit, and each booking slide has a box for your QR code
-- a presenter guide after the last slide: the run of show, the moments that matter, what to do when the room goes quiet, how to turn every question into a reason to book, which slide answers each doubt, and the numbers to check after
-- a list of what to gather before you go live, with any answer that could be read two ways flagged for you to settle
+- the plan: the promise, the one belief the class is built on and the beliefs it knocks down, the steps, the doubts, the proof, the gift, and three title options
+- `deck.pptx`: as many slides as your material makes (points appear one at a time, so the file has about twice as many pages) that open in PowerPoint, Keynote or Google Slides, with what to say and how to deliver it under every slide, a disclaimer on slide 2 to edit, and a box for your QR code on each booking slide
+- a truth list (`truth.md`): every line about a real person or a number, beside the line of yours it came from
+- a presenter guide after the last slide: the run of show, the moments that matter, what to do when the room goes quiet, which slide answers each doubt, and the numbers to count after
+- a list of what to gather before you go live
+- an honest list of what's still ahead after the deck: the sign-up page, the reminders, filling the room, and the follow-up
 - a dashboard of all of it, and `my-business.md` to keep for next time
 
 ## Not using Claude?
