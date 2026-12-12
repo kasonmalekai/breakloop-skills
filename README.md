@@ -5,6 +5,12 @@ Free Claude skills for coaches, made by [@kasonmalekai](https://instagram.com/ka
 | Skill | What it does |
 |---|---|
 | [The webinar builder](webinar-builder/) | Your whole book-a-call webinar as a PowerPoint deck, with what to say on every slide. |
+| [The niche winners](niche-winners/) | How the longest-running webinar ads in your niche are built, then up to three video scripts and an image ad on those beats, in your own words. |
+| [The funnel x-ray](funnel-xray/) | A rival's funnel taken apart on one timeline from what you paste, then your own version of the parts that matter. |
+| [The launch file](launch-file/) | Your next webinar's campaign as one file on your own dates, with a calendar file. It never touches your ad account. |
+| [The image ad builder](image-ads/) | Three finished image ads for the feed, from one photo of you and your own words. |
+| [Your buyers' words](buyer-words/) | What your buyers wrote and said, checked word for word and ranked, then ad hooks and your class's three beliefs written from it. |
+| [The freebie builder](freebie-builder/) | One piece of your method turned into your own free AI tool, with its page words and its hand-over email. |
 
 The earlier skills were retired in December 2026. New ones are added here as each one is ready.
 
