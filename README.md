@@ -11,6 +11,9 @@ Free Claude skills for coaches, made by [@kasonmalekai](https://instagram.com/ka
 | [The image ad builder](image-ads/) | Three finished image ads for the feed, from one photo of you and your own words. |
 | [Your buyers' words](buyer-words/) | What your buyers wrote and said, checked word for word and ranked, then ad hooks and your class's three beliefs written from it. |
 | [The freebie builder](freebie-builder/) | One piece of your method turned into your own free AI tool, with its page words and its hand-over email. |
+| [What your room asked](room-read/) | The chat export from a class you ran, read: every question and doubt ranked by how many people raised it, then ad and video ideas for the top ones. |
+| [The pre-call sequence](show-up-sold/) | Every message between the booking and the sales call, timed, plus a sort for no-shows and the one calendar setting to change. |
+| [The application filter](lead-filter/) | The application form that goes in front of a booked call, with its money brackets worked out from your price. The price never appears in the form. |
 
 The earlier skills were retired in December 2026. New ones are added here as each one is ready.
 
